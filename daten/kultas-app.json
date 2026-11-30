@@ -16,7 +16,7 @@
    "handle": "Kultas"
   }
  ],
- "stand": "2026-11-28",
+ "stand": "2026-11-30",
  "saeulen": [
   {
    "name": "Gut vs Schlecht",
@@ -134,7 +134,8 @@
       },
       {
        "titel": "Weizennudeln gegen Buchweizennudeln",
-       "status": "offen"
+       "status": "fertig",
+       "id": "K36_Buchweizennudeln"
       },
       {
        "titel": "Sonnencreme gegen Selbst gemacht",
@@ -155,11 +156,11 @@
       }
      ],
      "anzahl": 16,
-     "fertig": 5
+     "fertig": 6
     }
    ],
    "anzahl": 16,
-   "fertig": 5
+   "fertig": 6
   },
   {
    "name": "Supplemente",
@@ -362,7 +363,7 @@
       },
       {
        "titel": "Stress",
-       "status": "fertig",
+       "status": "online",
        "id": "K32_Stress"
       },
       {
@@ -436,7 +437,7 @@
       },
       {
        "titel": "Top 3: Besserer Schlaf",
-       "status": "fertig",
+       "status": "online",
        "id": "K33_Schlaf"
       },
       {
@@ -541,7 +542,7 @@
       },
       {
        "titel": "Was passiert, wenn du täglich morgens Zitronenwasser trinkst?",
-       "status": "fertig",
+       "status": "online",
        "id": "K34_Zitronenwasser"
       },
       {
@@ -667,7 +668,7 @@
       },
       {
        "titel": "Bio ist nicht Bio",
-       "status": "fertig",
+       "status": "online",
        "id": "K35_Bio"
       }
      ],
@@ -1081,11 +1082,10 @@
    "lang": true,
    "thema": "Stress",
    "titel": "Stress",
-   "status": "fertig",
+   "status": "online",
    "key": "KU|Zurück zum Ursprung|Stress",
    "id": "K32_Stress",
-   "datum": "2026-11-28",
-   "zeit": "20:00",
+   "gepostet_am": "2026-11-28",
    "nr": 29
   },
   {
@@ -1096,11 +1096,10 @@
    "lang": true,
    "thema": "Top 3: Besserer Schlaf",
    "titel": "Top 3: Besserer Schlaf",
-   "status": "fertig",
+   "status": "online",
    "key": "KU|Top 3|Top 3: Besserer Schlaf",
    "id": "K33_Schlaf",
-   "datum": "2026-11-29",
-   "zeit": "20:00",
+   "gepostet_am": "2026-11-29",
    "nr": 30
   },
   {
@@ -1111,11 +1110,10 @@
    "lang": true,
    "thema": "Was passiert, wenn du täglich morgens Zitronenwasser trinkst?",
    "titel": "Was passiert, wenn du täglich morgens Zitronenwasser trinkst?",
-   "status": "fertig",
+   "status": "online",
    "key": "KU|Was passiert, wenn …|Was passiert, wenn du täglich morgens Zitronenwasser trinkst?",
    "id": "K34_Zitronenwasser",
-   "datum": "2026-11-30",
-   "zeit": "20:00",
+   "gepostet_am": "2026-11-30",
    "nr": 31
   },
   {
@@ -1126,11 +1124,10 @@
    "lang": true,
    "thema": "Bio ist nicht Bio",
    "titel": "Bio ist nicht Bio",
-   "status": "fertig",
+   "status": "online",
    "key": "KU|Wahrheit oder Mythos|Bio ist nicht Bio",
    "id": "K35_Bio",
-   "datum": "2026-12-01",
-   "zeit": "20:00",
+   "gepostet_am": "2026-12-01",
    "nr": 32
   },
   {
@@ -1139,10 +1136,11 @@
    "format": "Gut vs Schlecht",
    "unterformat": "Gut vs Schlecht",
    "lang": true,
-   "thema": "Fluorid-Zahnpasta gegen Fluoridfreie Zahnpasta",
-   "titel": "Fluorid-Zahnpasta gegen Fluoridfreie Zahnpasta",
-   "status": "offen",
-   "key": "KU|Gut vs Schlecht|Fluorid-Zahnpasta gegen Fluoridfreie Zahnpasta",
+   "thema": "Weizennudeln gegen Buchweizennudeln",
+   "titel": "Weizennudeln gegen Buchweizennudeln",
+   "status": "fertig",
+   "key": "KU|Gut vs Schlecht|Weizennudeln gegen Buchweizennudeln",
+   "id": "K36_Buchweizennudeln",
    "datum": "2026-12-02",
    "zeit": "20:00",
    "nr": 33
@@ -1237,10 +1235,10 @@
    "format": "Gut vs Schlecht",
    "unterformat": "Gut vs Schlecht",
    "lang": true,
-   "thema": "Deo gegen Eigenes Deo",
-   "titel": "Deo gegen Eigenes Deo",
+   "thema": "Fluorid-Zahnpasta gegen Fluoridfreie Zahnpasta",
+   "titel": "Fluorid-Zahnpasta gegen Fluoridfreie Zahnpasta",
    "status": "offen",
-   "key": "KU|Gut vs Schlecht|Deo gegen Eigenes Deo",
+   "key": "KU|Gut vs Schlecht|Fluorid-Zahnpasta gegen Fluoridfreie Zahnpasta",
    "datum": "2026-12-09",
    "zeit": "20:00",
    "nr": 40
@@ -1335,10 +1333,10 @@
    "format": "Gut vs Schlecht",
    "unterformat": "Gut vs Schlecht",
    "lang": true,
-   "thema": "Weizennudeln gegen Buchweizennudeln",
-   "titel": "Weizennudeln gegen Buchweizennudeln",
+   "thema": "Deo gegen Eigenes Deo",
+   "titel": "Deo gegen Eigenes Deo",
    "status": "offen",
-   "key": "KU|Gut vs Schlecht|Weizennudeln gegen Buchweizennudeln",
+   "key": "KU|Gut vs Schlecht|Deo gegen Eigenes Deo",
    "datum": "2026-12-16",
    "zeit": "20:00",
    "nr": 47

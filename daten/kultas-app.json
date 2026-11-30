@@ -134,7 +134,7 @@
       },
       {
        "titel": "Weizennudeln gegen Buchweizennudeln",
-       "status": "fertig",
+       "status": "online",
        "id": "K36_Buchweizennudeln"
       },
       {
@@ -1138,11 +1138,10 @@
    "lang": true,
    "thema": "Weizennudeln gegen Buchweizennudeln",
    "titel": "Weizennudeln gegen Buchweizennudeln",
-   "status": "fertig",
+   "status": "online",
    "key": "KU|Gut vs Schlecht|Weizennudeln gegen Buchweizennudeln",
    "id": "K36_Buchweizennudeln",
-   "datum": "2026-12-02",
-   "zeit": "20:00",
+   "gepostet_am": "2026-12-02",
    "nr": 33
   },
   {

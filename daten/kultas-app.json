@@ -392,7 +392,7 @@
       },
       {
        "titel": "Rotlicht",
-       "status": "fertig",
+       "status": "online",
        "id": "K39_Rotlicht"
       },
       {
@@ -1197,11 +1197,10 @@
    "lang": true,
    "thema": "Rotlicht",
    "titel": "Rotlicht",
-   "status": "fertig",
+   "status": "online",
    "key": "KU|Zurück zum Ursprung|Rotlicht",
    "id": "K39_Rotlicht",
-   "datum": "2026-12-05",
-   "zeit": "20:00",
+   "gepostet_am": "2026-12-05",
    "nr": 37
   },
   {
@@ -1212,11 +1211,10 @@
    "lang": true,
    "thema": "Rotlicht",
    "titel": "Rotlicht",
-   "status": "fertig",
+   "status": "online",
    "key": "KU|Zurück zum Ursprung|Rotlicht",
    "id": "K39_Rotlicht",
-   "datum": "2026-12-05",
-   "zeit": "20:00",
+   "gepostet_am": "2026-12-05",
    "nr": 38
   },
   {

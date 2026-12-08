@@ -25,6 +25,14 @@
   {
    "name": "Planeten",
    "anzahl": 10
+  },
+  {
+   "name": "Geburtsbild",
+   "anzahl": 4
+  },
+  {
+   "name": "Häuser",
+   "anzahl": 12
   }
  ],
  "themen": [
@@ -56,6 +64,19 @@
   },
   {
    "tag": 3,
+   "reihe": "Häuser",
+   "titel": "1. Haus",
+   "hook": "Du willst wissen, wie du auftrittst?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 4,
    "reihe": "Planeten",
    "titel": "Sonne",
    "hook": "Du willst wissen, wer du im Kern bist?",
@@ -68,7 +89,7 @@
    }
   },
   {
-   "tag": 4,
+   "tag": 5,
    "reihe": "Human Design Typen",
    "titel": "Manifestor",
    "hook": "Du bist Manifestor und willst dich besser verstehen?",
@@ -81,7 +102,7 @@
    }
   },
   {
-   "tag": 5,
+   "tag": 6,
    "reihe": "Sternzeichen",
    "titel": "Stier",
    "hook": "Du bist Stier und willst dich besser verstehen?",
@@ -94,7 +115,7 @@
    }
   },
   {
-   "tag": 6,
+   "tag": 7,
    "reihe": "Elemente",
    "titel": "Element Feuer",
    "hook": "Dein Element ist Feuer und du willst dich besser verstehen?",
@@ -107,7 +128,7 @@
    }
   },
   {
-   "tag": 7,
+   "tag": 8,
    "reihe": "Numerologie",
    "titel": "Lebenszahl 2",
    "hook": "Deine Lebenszahl ist die 2 und du willst dich besser verstehen?",
@@ -120,7 +141,33 @@
    }
   },
   {
-   "tag": 8,
+   "tag": 9,
+   "reihe": "Geburtsbild",
+   "titel": "Aszendent",
+   "hook": "Du willst wissen, wie du auf andere wirkst?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 10,
+   "reihe": "Häuser",
+   "titel": "2. Haus",
+   "hook": "Du willst wissen, was dir Sicherheit gibt?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 11,
    "reihe": "Planeten",
    "titel": "Mond",
    "hook": "Du willst wissen, was du wirklich brauchst?",
@@ -133,7 +180,7 @@
    }
   },
   {
-   "tag": 9,
+   "tag": 12,
    "reihe": "Sternzeichen",
    "titel": "Zwillinge",
    "hook": "Du bist Zwillinge und willst dich besser verstehen?",
@@ -146,7 +193,7 @@
    }
   },
   {
-   "tag": 10,
+   "tag": 13,
    "reihe": "Numerologie",
    "titel": "Lebenszahl 3",
    "hook": "Deine Lebenszahl ist die 3 und du willst dich besser verstehen?",
@@ -159,7 +206,20 @@
    }
   },
   {
-   "tag": 11,
+   "tag": 14,
+   "reihe": "Häuser",
+   "titel": "3. Haus",
+   "hook": "Du willst wissen, wie du lernst und redest?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 15,
    "reihe": "Planeten",
    "titel": "Merkur",
    "hook": "Du willst wissen, wie du denkst und sprichst?",
@@ -172,7 +232,7 @@
    }
   },
   {
-   "tag": 12,
+   "tag": 16,
    "reihe": "Sternzeichen",
    "titel": "Krebs",
    "hook": "Du bist Krebs und willst dich besser verstehen?",
@@ -185,7 +245,7 @@
    }
   },
   {
-   "tag": 13,
+   "tag": 17,
    "reihe": "Numerologie",
    "titel": "Lebenszahl 4",
    "hook": "Deine Lebenszahl ist die 4 und du willst dich besser verstehen?",
@@ -198,7 +258,20 @@
    }
   },
   {
-   "tag": 14,
+   "tag": 18,
+   "reihe": "Häuser",
+   "titel": "4. Haus",
+   "hook": "Du willst wissen, wo du zu Hause bist?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 19,
    "reihe": "Human Design Typen",
    "titel": "Generator",
    "hook": "Du bist Generator und willst dich besser verstehen?",
@@ -211,7 +284,7 @@
    }
   },
   {
-   "tag": 15,
+   "tag": 20,
    "reihe": "Sternzeichen",
    "titel": "Löwe",
    "hook": "Du bist Löwe und willst dich besser verstehen?",
@@ -224,7 +297,7 @@
    }
   },
   {
-   "tag": 16,
+   "tag": 21,
    "reihe": "Planeten",
    "titel": "Venus",
    "hook": "Du willst wissen, wie du liebst?",
@@ -237,7 +310,7 @@
    }
   },
   {
-   "tag": 17,
+   "tag": 22,
    "reihe": "Elemente",
    "titel": "Element Erde",
    "hook": "Dein Element ist Erde und du willst dich besser verstehen?",
@@ -250,7 +323,7 @@
    }
   },
   {
-   "tag": 18,
+   "tag": 23,
    "reihe": "Numerologie",
    "titel": "Lebenszahl 5",
    "hook": "Deine Lebenszahl ist die 5 und du willst dich besser verstehen?",
@@ -263,7 +336,33 @@
    }
   },
   {
-   "tag": 19,
+   "tag": 24,
+   "reihe": "Geburtsbild",
+   "titel": "Chiron",
+   "hook": "Du willst wissen, wo deine alte Wunde sitzt?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 25,
+   "reihe": "Häuser",
+   "titel": "5. Haus",
+   "hook": "Du willst wissen, was dir Freude macht?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 26,
    "reihe": "Sternzeichen",
    "titel": "Jungfrau",
    "hook": "Du bist Jungfrau und willst dich besser verstehen?",
@@ -276,7 +375,7 @@
    }
   },
   {
-   "tag": 20,
+   "tag": 27,
    "reihe": "Planeten",
    "titel": "Mars",
    "hook": "Du willst wissen, was dich antreibt?",
@@ -289,7 +388,7 @@
    }
   },
   {
-   "tag": 21,
+   "tag": 28,
    "reihe": "Numerologie",
    "titel": "Lebenszahl 6",
    "hook": "Deine Lebenszahl ist die 6 und du willst dich besser verstehen?",
@@ -302,7 +401,20 @@
    }
   },
   {
-   "tag": 22,
+   "tag": 29,
+   "reihe": "Häuser",
+   "titel": "6. Haus",
+   "hook": "Du willst wissen, welcher Alltag dir guttut?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 30,
    "reihe": "Sternzeichen",
    "titel": "Waage",
    "hook": "Du bist Waage und willst dich besser verstehen?",
@@ -315,7 +427,7 @@
    }
   },
   {
-   "tag": 23,
+   "tag": 31,
    "reihe": "Human Design Typen",
    "titel": "Manifestierender Generator",
    "hook": "Du bist Manifestierender Generator und willst dich besser verstehen?",
@@ -328,7 +440,7 @@
    }
   },
   {
-   "tag": 24,
+   "tag": 32,
    "reihe": "Numerologie",
    "titel": "Lebenszahl 7",
    "hook": "Deine Lebenszahl ist die 7 und du willst dich besser verstehen?",
@@ -341,7 +453,20 @@
    }
   },
   {
-   "tag": 25,
+   "tag": 33,
+   "reihe": "Häuser",
+   "titel": "7. Haus",
+   "hook": "Du willst wissen, wen du als Partner suchst?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 34,
    "reihe": "Planeten",
    "titel": "Jupiter",
    "hook": "Du willst wissen, wo dein Glück liegt?",
@@ -354,7 +479,7 @@
    }
   },
   {
-   "tag": 26,
+   "tag": 35,
    "reihe": "Sternzeichen",
    "titel": "Skorpion",
    "hook": "Du bist Skorpion und willst dich besser verstehen?",
@@ -367,7 +492,7 @@
    }
   },
   {
-   "tag": 27,
+   "tag": 36,
    "reihe": "Elemente",
    "titel": "Element Luft",
    "hook": "Dein Element ist Luft und du willst dich besser verstehen?",
@@ -380,7 +505,7 @@
    }
   },
   {
-   "tag": 28,
+   "tag": 37,
    "reihe": "Numerologie",
    "titel": "Lebenszahl 8",
    "hook": "Deine Lebenszahl ist die 8 und du willst dich besser verstehen?",
@@ -393,7 +518,33 @@
    }
   },
   {
-   "tag": 29,
+   "tag": 38,
+   "reihe": "Geburtsbild",
+   "titel": "Lilith",
+   "hook": "Du willst wissen, welche Seite du unterdrückst?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 39,
+   "reihe": "Häuser",
+   "titel": "8. Haus",
+   "hook": "Du willst wissen, was dich tief bindet?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 40,
    "reihe": "Planeten",
    "titel": "Saturn",
    "hook": "Du willst wissen, wo deine größte Aufgabe liegt?",
@@ -406,7 +557,7 @@
    }
   },
   {
-   "tag": 30,
+   "tag": 41,
    "reihe": "Sternzeichen",
    "titel": "Schlangenträger",
    "hook": "Du bist Schlangenträger und willst dich besser verstehen?",
@@ -419,7 +570,7 @@
    }
   },
   {
-   "tag": 31,
+   "tag": 42,
    "reihe": "Human Design Typen",
    "titel": "Projektor",
    "hook": "Du bist Projektor und willst dich besser verstehen?",
@@ -432,7 +583,7 @@
    }
   },
   {
-   "tag": 32,
+   "tag": 43,
    "reihe": "Numerologie",
    "titel": "Lebenszahl 9",
    "hook": "Deine Lebenszahl ist die 9 und du willst dich besser verstehen?",
@@ -445,7 +596,20 @@
    }
   },
   {
-   "tag": 33,
+   "tag": 44,
+   "reihe": "Häuser",
+   "titel": "9. Haus",
+   "hook": "Du willst wissen, was deinem Leben Sinn gibt?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 45,
    "reihe": "Sternzeichen",
    "titel": "Schütze",
    "hook": "Du bist Schütze und willst dich besser verstehen?",
@@ -458,7 +622,7 @@
    }
   },
   {
-   "tag": 34,
+   "tag": 46,
    "reihe": "Planeten",
    "titel": "Uranus",
    "hook": "Du willst wissen, wo du anders bist?",
@@ -471,7 +635,7 @@
    }
   },
   {
-   "tag": 35,
+   "tag": 47,
    "reihe": "Numerologie",
    "titel": "Meisterzahl 11",
    "hook": "Deine Meisterzahl ist die 11 und du willst dich besser verstehen?",
@@ -484,7 +648,20 @@
    }
   },
   {
-   "tag": 36,
+   "tag": 48,
+   "reihe": "Häuser",
+   "titel": "10. Haus",
+   "hook": "Du willst wissen, wofür du bekannt wirst?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 49,
    "reihe": "Sternzeichen",
    "titel": "Steinbock",
    "hook": "Du bist Steinbock und willst dich besser verstehen?",
@@ -497,7 +674,7 @@
    }
   },
   {
-   "tag": 37,
+   "tag": 50,
    "reihe": "Planeten",
    "titel": "Neptun",
    "hook": "Du willst wissen, wovon du träumst?",
@@ -510,7 +687,7 @@
    }
   },
   {
-   "tag": 38,
+   "tag": 51,
    "reihe": "Elemente",
    "titel": "Element Wasser",
    "hook": "Dein Element ist Wasser und du willst dich besser verstehen?",
@@ -523,7 +700,7 @@
    }
   },
   {
-   "tag": 39,
+   "tag": 52,
    "reihe": "Numerologie",
    "titel": "Meisterzahl 22",
    "hook": "Deine Meisterzahl ist die 22 und du willst dich besser verstehen?",
@@ -536,7 +713,33 @@
    }
   },
   {
-   "tag": 40,
+   "tag": 53,
+   "reihe": "Geburtsbild",
+   "titel": "Mondknoten",
+   "hook": "Du willst wissen, wohin dein Weg führt?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 54,
+   "reihe": "Häuser",
+   "titel": "11. Haus",
+   "hook": "Du willst wissen, wo du dazugehörst?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 55,
    "reihe": "Sternzeichen",
    "titel": "Wassermann",
    "hook": "Du bist Wassermann und willst dich besser verstehen?",
@@ -549,7 +752,7 @@
    }
   },
   {
-   "tag": 41,
+   "tag": 56,
    "reihe": "Human Design Typen",
    "titel": "Reflektor",
    "hook": "Du bist Reflektor und willst dich besser verstehen?",
@@ -562,7 +765,7 @@
    }
   },
   {
-   "tag": 42,
+   "tag": 57,
    "reihe": "Planeten",
    "titel": "Pluto",
    "hook": "Du willst wissen, was dich tief verändert?",
@@ -575,7 +778,7 @@
    }
   },
   {
-   "tag": 43,
+   "tag": 58,
    "reihe": "Numerologie",
    "titel": "Meisterzahl 33",
    "hook": "Deine Meisterzahl ist die 33 und du willst dich besser verstehen?",
@@ -588,7 +791,20 @@
    }
   },
   {
-   "tag": 44,
+   "tag": 59,
+   "reihe": "Häuser",
+   "titel": "12. Haus",
+   "hook": "Du willst wissen, was du vor dir versteckst?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 60,
    "reihe": "Sternzeichen",
    "titel": "Fische",
    "hook": "Du bist Fische und willst dich besser verstehen?",

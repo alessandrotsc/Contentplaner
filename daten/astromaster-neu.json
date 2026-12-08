@@ -816,5 +816,59 @@
     "status": "offen"
    }
   }
- ]
+ ],
+ "wochenreihe": {
+  "name": "Analyse der Woche",
+  "zeit": "15:00",
+  "folgen": [
+   {
+    "datum": "2026-12-13",
+    "titel": "Dein persönliches Jahr 2027",
+    "notiz": "Buch, 9,99 €",
+    "status": "offen"
+   },
+   {
+    "datum": "2026-12-20",
+    "titel": "Dein Profil",
+    "notiz": "kostenlos",
+    "status": "offen"
+   },
+   {
+    "datum": "2026-12-27",
+    "titel": "Dein Himmelsplan",
+    "notiz": "19,99 €",
+    "status": "offen"
+   },
+   {
+    "datum": "2027-01-03",
+    "titel": "Deine Zahlen",
+    "notiz": "Numerologie, 19,99 €",
+    "status": "offen"
+   },
+   {
+    "datum": "2027-01-10",
+    "titel": "Dein Human Design",
+    "notiz": "19,99 €",
+    "status": "offen"
+   },
+   {
+    "datum": "2027-01-17",
+    "titel": "Deine Vier Säulen",
+    "notiz": "19,99 €",
+    "status": "offen"
+   },
+   {
+    "datum": "2027-01-24",
+    "titel": "Deine Alten Kulturen",
+    "notiz": "19,99 €",
+    "status": "offen"
+   },
+   {
+    "datum": "2027-01-31",
+    "titel": "Deine Meisteranalyse",
+    "notiz": "Paket, 79,99 €",
+    "status": "offen"
+   }
+  ]
+ }
 }

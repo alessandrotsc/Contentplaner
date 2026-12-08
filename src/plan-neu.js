@@ -11,6 +11,7 @@
 import * as S from "./store.js";
 import { Z, neu } from "./zustand.js";
 import { el } from "./ui.js";
+import { langesDatum } from "./datum.js";
 
 const plaene = {};        // Projektname klein -> Plan, null = keine Datei, undefined = noch nicht gefragt
 let neuFuer = null;       // Projekt-ID, fuer die der neue Plan gezeigt wird. Nicht gemerkt: beim Oeffnen gilt der alte Plan.
@@ -57,6 +58,17 @@ export function planNeuAnsicht(plan) {
       el("ul", { class: "stufen" },
         el("li", { text: "Reihen: " + plan.reihen.map((r) => `${r.name} ${r.anzahl}`).join(", ") }),
         el("li", { text: "Je Thema 1 Short und 1 Langvideo, Hinweis-Ziel: " + plan.ziel }))),
+    // Wochenreihe (z.B. Analyse der Woche): eigener Block mit festen Tagen, zaehlt nicht zur Tagesfolge
+    plan.wochenreihe?.folgen?.length ? el("div", { class: "saeule" },
+      el("div", { class: "saeule-kopf" },
+        el("span", { class: "saeule-nr", text: "+" }),
+        el("div", {}, el("b", { text: plan.wochenreihe.name }),
+          el("small", { text: `${plan.wochenreihe.folgen.length} Folgen, zusätzlich zur Tagesfolge, ${plan.wochenreihe.zeit} Uhr` }))),
+      plan.wochenreihe.folgen.map((f, i) => el("div", { class: "reihe-zeile" },
+        el("span", { class: "nr", text: i + 1 }),
+        el("div", {},
+          el("b", { text: f.titel }),
+          el("small", { text: [`${langesDatum(f.datum)} · ${plan.wochenreihe.zeit}`, f.notiz, f.status].filter(Boolean).join(" · ") }))))) : null,
     el("div", { class: "saeule" },
       el("div", { class: "saeule-kopf" },
         el("span", { class: "saeule-nr", text: "→" }),

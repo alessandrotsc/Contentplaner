@@ -642,3 +642,9 @@ select.eingabe { -webkit-appearance: none; appearance: none; }
 .segment.engagement-modus { background: #F2EEE6; border-color: var(--linie); margin: 10px 0 12px; }
 .segment.engagement-modus button { color: var(--ink-2); }
 .segment.engagement-modus button.an { background: var(--navy); color: #fff; }
+
+/* Neuer Plan (Entwurf) */
+.entwurf-vermerk { background: #FBF3DF; border: 1px solid var(--gold); border-radius: 14px; padding: 11px 14px; margin-bottom: 16px; }
+.entwurf-vermerk b { display: block; font-size: 15px; color: #6B4E12; }
+.entwurf-vermerk small { display: block; font-size: 12.5px; line-height: 1.45; color: #6B4E12; margin-top: 2px; }
+.reihe-zeile small.hook { font-size: 13px; color: var(--ink-2); margin: 3px 0; }

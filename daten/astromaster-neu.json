@@ -1,0 +1,470 @@
+{
+ "typ": "plan-neu",
+ "projekt": "Astromaster",
+ "stand": "2026-12-08",
+ "vermerk": "Entwurf, noch nicht gestartet",
+ "start": null,
+ "ziel": "kostenlose Analyse",
+ "reihen": [
+  {
+   "name": "Sternzeichen",
+   "anzahl": 13
+  },
+  {
+   "name": "Elemente",
+   "anzahl": 4
+  },
+  {
+   "name": "Numerologie",
+   "anzahl": 12
+  },
+  {
+   "name": "Human Design Typen",
+   "anzahl": 5
+  }
+ ],
+ "themen": [
+  {
+   "tag": 1,
+   "reihe": "Sternzeichen",
+   "titel": "Widder",
+   "hook": "Du bist Widder und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 2,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 1",
+   "hook": "Deine Lebenszahl ist die 1 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 3,
+   "reihe": "Human Design Typen",
+   "titel": "Manifestor",
+   "hook": "Du bist Manifestor und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 4,
+   "reihe": "Sternzeichen",
+   "titel": "Stier",
+   "hook": "Du bist Stier und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 5,
+   "reihe": "Elemente",
+   "titel": "Element Feuer",
+   "hook": "Dein Element ist Feuer und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 6,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 2",
+   "hook": "Deine Lebenszahl ist die 2 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 7,
+   "reihe": "Sternzeichen",
+   "titel": "Zwillinge",
+   "hook": "Du bist Zwillinge und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 8,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 3",
+   "hook": "Deine Lebenszahl ist die 3 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 9,
+   "reihe": "Sternzeichen",
+   "titel": "Krebs",
+   "hook": "Du bist Krebs und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 10,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 4",
+   "hook": "Deine Lebenszahl ist die 4 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 11,
+   "reihe": "Human Design Typen",
+   "titel": "Generator",
+   "hook": "Du bist Generator und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 12,
+   "reihe": "Sternzeichen",
+   "titel": "Löwe",
+   "hook": "Du bist Löwe und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 13,
+   "reihe": "Elemente",
+   "titel": "Element Erde",
+   "hook": "Dein Element ist Erde und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 14,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 5",
+   "hook": "Deine Lebenszahl ist die 5 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 15,
+   "reihe": "Sternzeichen",
+   "titel": "Jungfrau",
+   "hook": "Du bist Jungfrau und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 16,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 6",
+   "hook": "Deine Lebenszahl ist die 6 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 17,
+   "reihe": "Sternzeichen",
+   "titel": "Waage",
+   "hook": "Du bist Waage und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 18,
+   "reihe": "Human Design Typen",
+   "titel": "Manifestierender Generator",
+   "hook": "Du bist Manifestierender Generator und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 19,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 7",
+   "hook": "Deine Lebenszahl ist die 7 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 20,
+   "reihe": "Sternzeichen",
+   "titel": "Skorpion",
+   "hook": "Du bist Skorpion und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 21,
+   "reihe": "Elemente",
+   "titel": "Element Luft",
+   "hook": "Dein Element ist Luft und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 22,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 8",
+   "hook": "Deine Lebenszahl ist die 8 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 23,
+   "reihe": "Sternzeichen",
+   "titel": "Schlangenträger",
+   "hook": "Du bist Schlangenträger und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 24,
+   "reihe": "Human Design Typen",
+   "titel": "Projektor",
+   "hook": "Du bist Projektor und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 25,
+   "reihe": "Numerologie",
+   "titel": "Lebenszahl 9",
+   "hook": "Deine Lebenszahl ist die 9 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 26,
+   "reihe": "Sternzeichen",
+   "titel": "Schütze",
+   "hook": "Du bist Schütze und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 27,
+   "reihe": "Numerologie",
+   "titel": "Meisterzahl 11",
+   "hook": "Deine Meisterzahl ist die 11 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 28,
+   "reihe": "Sternzeichen",
+   "titel": "Steinbock",
+   "hook": "Du bist Steinbock und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 29,
+   "reihe": "Elemente",
+   "titel": "Element Wasser",
+   "hook": "Dein Element ist Wasser und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 30,
+   "reihe": "Numerologie",
+   "titel": "Meisterzahl 22",
+   "hook": "Deine Meisterzahl ist die 22 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 31,
+   "reihe": "Sternzeichen",
+   "titel": "Wassermann",
+   "hook": "Du bist Wassermann und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 32,
+   "reihe": "Human Design Typen",
+   "titel": "Reflektor",
+   "hook": "Du bist Reflektor und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 33,
+   "reihe": "Numerologie",
+   "titel": "Meisterzahl 33",
+   "hook": "Deine Meisterzahl ist die 33 und du willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  },
+  {
+   "tag": 34,
+   "reihe": "Sternzeichen",
+   "titel": "Fische",
+   "hook": "Du bist Fische und willst dich besser verstehen?",
+   "ziel": "kostenlose Analyse",
+   "short": {
+    "status": "offen"
+   },
+   "lang": {
+    "status": "offen"
+   }
+  }
+ ]
+}

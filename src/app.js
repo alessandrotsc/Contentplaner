@@ -21,6 +21,7 @@ import * as Server from "./server.js";
 import { ablageLaden } from "./posten.js";
 import { storiesBereich } from "./stories.js";
 import { kommentareBereich } from "./kommentare.js";
+import { planNeu, planUmschalter, planNeuAnsicht } from "./plan-neu.js";
 
 const app = document.getElementById("app");
 
@@ -50,7 +51,8 @@ function kopf() {
       titel,
     ),
     Z.bereich !== "mehr" && filterLeiste(),
-    Z.bereich === "kalender" && kalenderKopf(),
+    planUmschalter(),
+    Z.bereich === "kalender" && !planNeu() && kalenderKopf(),
   );
 }
 
@@ -100,7 +102,9 @@ function zeichnen() {
   app.dataset.bereich = Z.bereich;
 
   const inhalt = el("main", { class: "inhalt bereich-" + Z.bereich });
-  const ansicht = Z.bereich === "kalender" ? kalender()
+  const plan = planNeu();   // Neuer Plan (Entwurf) statt Kalender oder Formate, nur wenn umgeschaltet
+  const ansicht = plan ? planNeuAnsicht(plan)
+                : Z.bereich === "kalender" ? kalender()
                 : Z.bereich === "stories" ? storiesBereich()
                 : Z.bereich === "kommentare" ? kommentareBereich()
                 : Z.bereich === "formate" ? formateBereich()
@@ -111,7 +115,7 @@ function zeichnen() {
   if (gleicherBereich && Z.bereich !== "kalender") inhalt.scrollTop = scroll;
 
   document.querySelector(".fab")?.remove();
-  if (Z.bereich === "kalender") {
+  if (Z.bereich === "kalender" && !plan) {
     document.body.append(el("button", { class: "fab", "aria-label": "Neuer Eintrag",
       onclick: () => eintragDialog({ datum: Z.gewaehlt }) }, ikon("plus")));
   }

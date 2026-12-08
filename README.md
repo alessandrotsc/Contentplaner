@@ -42,6 +42,13 @@ Am Mac: `python3 01_Contentplan/app_export.py` im Astromaster-Ordner, dann in de
 App unter Mehr › Datei einlesen `astromaster-app.json` wählen. Wird
 zusammengeführt: Kalender, Zahlen und eigene Formate bleiben.
 
+## Neuer Plan (Entwurf) neben dem alten
+
+Liegt für ein Projekt `daten/<projekt>-neu.json` bereit, zeigt die App in Kalender
+und Formate den Umschalter „Alter Plan / Neuer Plan“. Beim Öffnen gilt immer der
+alte Plan. Der neue Plan wird nur angezeigt, nie in den Speicher übernommen.
+Astromaster: `python3 01_Contentplan/neu/app_export_neu.py`, dann committen und pushen.
+
 ## Später zur echten App
 
 Reines HTML, CSS und JS-Module ohne Server. Mit Capacitor lässt sich der Ordner

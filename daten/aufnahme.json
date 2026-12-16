@@ -93,7 +93,21 @@
             ]
           }
         ],
-        "thema": "Aszendent"
+        "thema": "Aszendent",
+        "skript": [
+          {
+            "name": "Was ist dein Aszendent?",
+            "text": "Dein Aszendent ist das Zeichen, das im Moment deiner Geburt am östlichen Horizont aufgestiegen ist. Dein Sonnenzeichen zeigt, wer du im Kern bist. Der Aszendent zeigt, wie du auftrittst."
+          },
+          {
+            "name": "Warum er so wichtig ist",
+            "text": "Er ist das, was andere als Erstes von dir sehen, noch bevor sie dich kennen. Deshalb passt er oft gar nicht zu deinem Sonnenzeichen, und du hast das Gefühl, dass die Leute dich falsch verstehen. Und weil sich der Aszendent ungefähr alle zwei Stunden ändert, kannst du ihn nur mit deiner Geburtszeit ausrechnen."
+          },
+          {
+            "name": "Was du tun kannst",
+            "text": "Schau in deiner Geburtsurkunde nach deiner Geburtszeit oder frag deine Eltern. Dann rechne deinen Aszendenten aus und vergleiche ihn mit deinem Sonnenzeichen. So siehst du, wie beides bei dir zusammenspielt."
+          }
+        ]
       }
     ]
   }

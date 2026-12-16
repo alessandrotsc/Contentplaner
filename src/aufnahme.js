@@ -95,12 +95,16 @@ export function aufnahmeBereich() {
   if (!projekte.length) return el("div", { class: "seite" }, zurueckZu && el("button", { class: "au-knopf", text: "‹ Kalender", onclick: heimgehen }), el("div", { class: "hinweis", text: d ? "Für dieses Projekt gibt es noch keine Aufnahmeblätter." : "Aufnahmeblätter werden geladen." }));
   return el("div", { class: "seite" },
     zurueckZu && el("button", { class: "au-knopf", text: "‹ Kalender", onclick: heimgehen }),
-    el("div", { class: "hinweis", text: "Hook und Abschluss stehen fest. Dazwischen nur Stichpunkte: erst Problem, dann Warum, dann Alternative." }),
+    el("div", { class: "au-kopf" }, el("div", { class: "segment" },
+      el("button", { class: skriptAn ? "" : "an", text: "Frei sprechen (Stichpunkte)", onclick: () => { skriptAn = false; neu(); } }),
+      el("button", { class: skriptAn ? "an" : "", text: "Ganzes Skript", onclick: () => { skriptAn = true; neu(); } }))),
+    el("div", { class: "hinweis", text: "Karte antippen, dann siehst du das Blatt in der gewählten Fassung. Hook und Abschluss stehen immer fest." }),
     projekte.map(({ p, d: pd }) => el("div", { class: "saeule" },
       el("div", { class: "saeule-kopf" }, el("div", {}, el("b", { text: p.name }), el("small", { text: `${pd.videos.length} Blätter` }))),
       pd.videos.map((v, i) => el("button", { class: "reihe-zeile au-zeile", onclick: () => { offen = { projekt: p.id, i }; schritt = -1; neu(); } },
         el("span", { class: "nr", text: i + 1 }),
-        el("div", {}, el("b", { text: v.titel }), el("small", { class: "hook", text: `„${v.hook}“` })))))));
+        el("div", {}, el("b", { text: v.titel }), el("small", { class: "hook", text: `„${v.hook}“` })),
+        el("span", { class: "nr", text: "›" }))))));
 }
 
 /** Aus dem Kalender: Blatt zum Thema oeffnen, falls es eins gibt, sonst Liste. */

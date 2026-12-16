@@ -1,9 +1,18 @@
 {
  "typ": "plan-neu",
  "projekt": "Astromaster",
- "stand": "2026-12-08",
- "vermerk": "Entwurf, noch nicht gestartet",
- "start": null,
+ "stand": "2026-12-16",
+ "vermerk": "Neuer Plan, startet 22.12.2026",
+ "start": "2026-12-22",
+ "rhythmus": {
+  "tage": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "zeit": "18:00"
+ },
  "ziel": "kostenlose Analyse",
  "reihen": [
   {
@@ -819,7 +828,7 @@
  ],
  "wochenreihe": {
   "name": "Analyse der Woche",
-  "zeit": "15:00",
+  "zeit": "18:00",
   "folgen": [
    {
     "datum": "2026-12-13",

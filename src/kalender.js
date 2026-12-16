@@ -7,10 +7,14 @@ import * as S from "./store.js";
 import * as D from "./datum.js";
 import { Z, neu, eintragPasst } from "./zustand.js";
 import { el, ikon, ikonKnopf, dialog, feld, pillen } from "./ui.js";
+import { planAn, planEintraege } from "./plan-neu.js";
+import { aufnahmeOeffnen } from "./aufnahme.js";
 import { zuEintrag, postenDialog, bilderDialog, istErledigt, geplanteZeiten, zeitText } from "./posten.js";
 
 function anTag(tag) {
-  return S.eintraege()
+  // Neuer Plan: erzeugte Eintraege fuer Projekte mit Plan, die anderen Projekte zeigen ihre normalen Eintraege
+  const np = planAn() ? planEintraege(tag) : null;
+  return [...S.eintraege().filter((e) => !np?.ohne.has(e.projektId)), ...(np?.aus || [])]
     .filter((e) => eintragPasst(e) && D.faelltAuf(e, tag))
     .sort((a, b) => (a.zeit || "99").localeCompare(b.zeit || "99"));
 }
@@ -171,6 +175,7 @@ function plattformIcons(e) {
 
 /** Liegt das fertige Video auf dem Server, zuerst die Posten-Ansicht, sonst gleich bearbeiten. */
 function oeffnen(e, tag) {
+  if (e.virtuell) { aufnahmeOeffnen(e); return; }
   const v = zuEintrag(e);
   if (e.bilder && Object.keys(e.bilder).length) bilderDialog(e, () => eintragDialog(e, tag));
   else if (v) postenDialog(e, v, () => eintragDialog(e, tag));

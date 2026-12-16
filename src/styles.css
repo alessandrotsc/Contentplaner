@@ -648,3 +648,22 @@ select.eingabe { -webkit-appearance: none; appearance: none; }
 .entwurf-vermerk b { display: block; font-size: 15px; color: #6B4E12; }
 .entwurf-vermerk small { display: block; font-size: 12.5px; line-height: 1.45; color: #6B4E12; margin-top: 2px; }
 .reihe-zeile small.hook { font-size: 13px; color: var(--ink-2); margin: 3px 0; }
+
+/* Aufnahme: Hook fest, Hauptteil Stichpunkte, Abschluss Clip */
+.au-zeile { width: 100%; text-align: left; background: none; border: 0; font: inherit; cursor: pointer; }
+.au-kopf { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.au-kopf b { flex: 1; font-size: 16px; }
+.au-knopf { border: 1px solid var(--linie); background: var(--weiss); border-radius: 12px; padding: 10px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+.au-knopf.haupt { background: var(--blau); color: #fff; border-color: var(--blau); }
+.au-knopf:disabled { opacity: .35; }
+.au-teil { background: var(--weiss); border-radius: var(--radius); box-shadow: var(--karten-schatten); padding: 14px 16px; margin-bottom: 12px; border-left: 6px solid var(--blau); }
+.au-teil.fest { border-left-color: var(--gold); }
+.au-teil.clip { border-left-color: var(--ink-3); opacity: .75; }
+.au-teil h3 { margin: 0 0 8px; font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.au-teil p { margin: 0; font-size: 17px; line-height: 1.5; }
+.au-teil ul { margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.45; }
+.au-teil li { margin: 6px 0; }
+.au-teil.gross p, .au-teil.gross ul { font-size: 26px; line-height: 1.4; }
+.au-pruefen { font-style: normal; font-size: 11px; font-weight: 700; color: #6B4E12; background: #FBF3DF; border-radius: 6px; padding: 1px 6px; margin-left: 6px; white-space: nowrap; }
+.au-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; }
+.au-nav small { color: var(--ink-3); }

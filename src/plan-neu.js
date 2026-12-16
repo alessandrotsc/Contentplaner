@@ -9,17 +9,16 @@
  */
 
 import * as S from "./store.js";
-import { Z, neu } from "./zustand.js";
+import { Z, neu, aktiveProjekte } from "./zustand.js";
+import * as D from "./datum.js";
 import { el } from "./ui.js";
 import { langesDatum } from "./datum.js";
 
 const plaene = {};        // Projektname klein -> Plan, null = keine Datei, undefined = noch nicht gefragt
-let neuFuer = null;       // Projekt-ID, fuer die der neue Plan gezeigt wird. Nicht gemerkt: beim Oeffnen gilt der alte Plan.
+let neuAn = false;        // Nicht gemerkt: beim Oeffnen gilt der alte Plan. Gilt fuer alle Projekte zugleich.
 
-function planVon(projektId) {
-  const p = projektId && S.projekt(projektId);
-  if (!p || !["kalender", "formate"].includes(Z.bereich)) return null;
-  const name = p.name.toLowerCase();
+function planVon(projekt) {
+  const name = projekt.name.toLowerCase();
   if (plaene[name] === undefined) {
     plaene[name] = null;
     fetch(`daten/${name}-neu.json`, { cache: "no-store" })
@@ -30,27 +29,61 @@ function planVon(projektId) {
   return plaene[name];
 }
 
-/** Der neue Plan, wenn er gerade gezeigt werden soll, sonst null (dann gilt alles wie bisher). */
+/** Projekte, die der Filter zeigt und fuer die ein neuer Plan bereitliegt. */
+const mitPlan = () => aktiveProjekte().map((p) => ({ p, plan: planVon(p) })).filter((x) => x.plan);
+
+/** Neuer Plan gewaehlt und fuer mindestens ein gezeigtes Projekt vorhanden? */
+export const planAn = () => neuAn && ["kalender", "formate"].includes(Z.bereich) && mitPlan().length > 0;
+
+/** Formate-Bereich: die neuen Plaene der gezeigten Projekte, sonst null (dann gilt alles wie bisher). */
 export function planNeu() {
-  return neuFuer && neuFuer === Z.projektId ? planVon(Z.projektId) : null;
+  return planAn() && Z.bereich === "formate" ? mitPlan().map((x) => x.plan) : null;
 }
 
-/** Umschalter im Kopf. Nur bei Projekten, fuer die ein neuer Plan bereitliegt. */
+/** Umschalter im Kopf. Nur wenn fuer ein gezeigtes Projekt ein neuer Plan bereitliegt. */
 export function planUmschalter() {
-  if (!planVon(Z.projektId)) return null;
-  const an = neuFuer === Z.projektId;
+  if (!["kalender", "formate"].includes(Z.bereich) || !mitPlan().length) return null;
   const knopf = (text, aktiv, ziel) => el("button", { class: aktiv ? "an" : "", text, "aria-pressed": String(aktiv),
-    onclick: () => { neuFuer = ziel; neu(); } });
+    onclick: () => { neuAn = ziel; neu(); } });
   return el("div", { class: "kal-kopf" },
     el("div", { class: "segment", role: "group", "aria-label": "Plan wählen" },
-      knopf("Alter Plan", !an, null), knopf("Neuer Plan", an, Z.projektId)));
+      knopf("Alter Plan", !neuAn, false), knopf("Neuer Plan", neuAn, true)));
+}
+
+/**
+ * Eintraege des neuen Plans fuer einen Tag. Rhythmus: plan.rhythmus.tage (Mo=0), ab plan.start;
+ * Thema n = n-ter Plantag, nach dem letzten Thema wieder von vorn. Sonntag: Wochenreihe, ebenfalls im Kreis.
+ * Projekte ohne neuen Plan zeigen ihre normalen Eintraege (aktuelle Kalenderansicht).
+ */
+export function planEintraege(tag) {
+  const aus = [];
+  for (const { p, plan } of mitPlan()) {
+    if (!plan.start || tag < plan.start) continue;
+    const wd = D.wochentag(tag);
+    const basis = { projektId: p.id, datum: tag, status: "idee", plattformIds: [], virtuell: true };
+    if (plan.rhythmus?.tage.includes(wd)) {
+      const L = plan.rhythmus.tage.length;
+      const vorher = (w) => plan.rhythmus.tage.filter((t) => t < w).length;
+      const wochen = Math.floor(D.tageZwischen(D.montagDerWoche(plan.start), D.montagDerWoche(tag)) / 7);
+      const n = wochen * L + vorher(wd) - vorher(D.wochentag(plan.start));
+      const t = plan.themen[((n % plan.themen.length) + plan.themen.length) % plan.themen.length];
+      aus.push({ ...basis, id: `neu|${p.id}|${tag}`, zeit: plan.rhythmus.zeit, titel: `${t.titel} (${t.reihe})`, thema: t.titel,
+        notiz: `Plantag ${t.tag} von ${plan.themen.length}, Runde ${Math.floor(n / plan.themen.length) + 1}. Short und Langvideo.` });
+    } else if (wd === 6 && plan.wochenreihe?.folgen?.length) {
+      const f = plan.wochenreihe.folgen, w = Math.floor(D.tageZwischen(f[0].datum, tag) / 7);
+      if (w >= 0) aus.push({ ...basis, id: `neu|${p.id}|${tag}`, zeit: plan.wochenreihe.zeit,
+        titel: `${plan.wochenreihe.name}: ${f[w % f.length].titel}`, notiz: f[w % f.length].notiz || "" });
+    }
+  }
+  const ohne = new Set(mitPlan().map((x) => x.p.id));
+  return { aus, ohne };
 }
 
 export function planNeuAnsicht(plan) {
   const offen = (art) => plan.themen.filter((t) => t[art]?.status === "offen").length;
   return el("div", { class: "seite" },
     el("div", { class: "entwurf-vermerk", role: "status" }, el("b", { text: plan.vermerk || "Entwurf" }),
-      el("small", { text: "Der alte Plan läuft weiter und bleibt unverändert. " + (plan.start ? `Start: ${plan.start}` : "Noch kein Starttermin.") })),
+      el("small", { text: "Der alte Plan läuft weiter und bleibt unverändert. " + (plan.start ? `Start: ${langesDatum(plan.start)}, ${plan.rhythmus ? "Di bis Fr " + plan.rhythmus.zeit + " Uhr, Sonntag Wochenreihe" : ""}` : "Noch kein Starttermin.") })),
     el("div", { class: "karte-gross" },
       el("div", { class: "kennzahl-reihe" },
         zahl(plan.themen.length, "Themen"), zahl(plan.reihen.length, "Reihen"),
@@ -73,7 +106,7 @@ export function planNeuAnsicht(plan) {
       el("div", { class: "saeule-kopf" },
         el("span", { class: "saeule-nr", text: "→" }),
         el("div", {}, el("b", { text: "Reihenfolge" }),
-          el("small", { text: `Tag 1 bis ${plan.themen.length}, noch ohne Datum` }))),
+          el("small", { text: `Tag 1 bis ${plan.themen.length}, danach wieder von vorn` }))),
       plan.themen.map((t) => el("div", { class: "reihe-zeile" },
         el("span", { class: "nr", text: t.tag }),
         el("div", {},

@@ -1,0 +1,100 @@
+{
+  "kultas": {
+    "abschluss": "Fester Abschluss-Clip (Link in der Bio, umschauen, Folge-Satz). Kommt automatisch ans Videoende. Nicht sprechen.",
+    "videos": [
+      {
+        "titel": "Jodsalz gegen Ursalz",
+        "hook": "Du streust jeden Tag Fluorid aufs Essen? Wenn du Jodsalz aus dem Supermarkt nimmst, vermutlich ja. Denn in den billigen Salzen steckt oft beides drin, Jod und Fluorid.",
+        "teile": [
+          {
+            "name": "1. Das Problem: Jodsalz",
+            "punkte": [
+              "Billige Salze (ab ca. 50 Cent) haben Jod und Fluorid \"als Bonus\" drin",
+              "Oft voll mit Mikroplastik",
+              "Fluorid konkurriert mit Jod, das Jod kann dann nicht richtig wirken [prüfen]"
+            ]
+          },
+          {
+            "name": "2. Warum das ein Problem ist",
+            "punkte": [
+              "Jod, wegen dem man das Salz kauft, kommt womöglich nicht richtig an [prüfen]",
+              "Salz selbst ist nicht der Feind: es bringt das Wasser in die Zellen, der Körper braucht es"
+            ]
+          },
+          {
+            "name": "3. Die Alternative: keltisches Salz / Ursalz",
+            "punkte": [
+              "Keltisches Salz (Ursalz), ohne Zusätze und ohne Fluorid",
+              "Noch mit seinen Mineralien [prüfen]",
+              "Jod stattdessen aus Algen: Nori (wie beim Sushi), Spirulina, Chlorella",
+              "Bei Schilddrüsenproblemen vorher mit dem Arzt sprechen",
+              "Tipp: eine Prise im Morgenwasser, damit das Wasser in die Zellen kommt"
+            ]
+          }
+        ],
+        "skript": [
+          {
+            "name": "Das Problem",
+            "text": "Diese Salze kosten teilweise nur fünfzig Cent. Dafür steckt neben dem Salz oft auch Mikroplastik drin."
+          },
+          {
+            "name": "Warum das ein Problem ist",
+            "text": "Das Fluorid konkurriert nämlich mit dem Jod. [prüfen] Das Jod, wegen dem du das Salz gekauft hast, kommt dann womöglich gar nicht richtig an. Dabei ist Salz an sich gar nicht schlecht, dein Körper braucht es, damit das Wasser überhaupt in deine Zellen kommt."
+          },
+          {
+            "name": "Die Alternative",
+            "text": "Nimm lieber Ursalz oder keltisches Salz, ohne Zusätze und ohne Fluorid. Da hast du ein Salz, das noch seine Mineralien hat. [prüfen]"
+          },
+          {
+            "name": "Einwand",
+            "text": "Aber woher bekommst du dann dein Jod? Zum Beispiel aus Algen, etwa aus Nori-Blättern, die kennst du vom Sushi. Wenn du Probleme mit der Schilddrüse hast, sprich das vorher mit deinem Arzt ab."
+          },
+          {
+            "name": "Trick",
+            "text": "Und noch ein Tipp: Gib morgens eine Prise von dem guten Salz in dein Glas Wasser."
+          },
+          {
+            "name": "Verweis",
+            "text": "Mehr dazu findest du in unserem Langvideo auf YouTube."
+          }
+        ]
+      }
+    ]
+  },
+  "astromaster": {
+    "abschluss": "Fester Abschluss-Clip (Link in der Bio, umschauen, Folge-Satz). Kommt automatisch ans Videoende. Nicht sprechen.",
+    "videos": [
+      {
+        "titel": "Aszendent (Entwurf)",
+        "hook": "Du kennst dein Sternzeichen. Aber das zeigt nur, wer du innen bist. Wie andere dich sehen, zeigt ein Zeichen, das fast keiner kennt.",
+        "vorAbschluss": "Wenn du mehr über dich wissen willst, mach unsere kostenlose Analyse.",
+        "teile": [
+          {
+            "name": "1. Was ist dein Aszendent?",
+            "punkte": [
+              "Das Zeichen, das bei deiner Geburt am Osthorizont aufstieg",
+              "Dein Sonnenzeichen ist dein Kern, der Aszendent ist dein Auftreten"
+            ]
+          },
+          {
+            "name": "2. Warum er so wichtig ist",
+            "punkte": [
+              "Erster Eindruck: so wirkst du auf andere, bevor sie dich kennen",
+              "Oft passt der Aszendent nicht zum Sonnenzeichen, daher das Gefühl, man werde falsch verstanden",
+              "Er wechselt etwa alle zwei Stunden: ohne Geburtszeit lässt er sich nicht berechnen"
+            ]
+          },
+          {
+            "name": "3. Was du tun kannst",
+            "punkte": [
+              "Geburtszeit nachschauen (Geburtsurkunde, Eltern fragen)",
+              "Aszendent berechnen und mit dem Sonnenzeichen vergleichen",
+              "Danach in der Analyse sehen, wie beides zusammenspielt"
+            ]
+          }
+        ],
+        "thema": "Aszendent"
+      }
+    ]
+  }
+}

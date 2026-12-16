@@ -21,12 +21,14 @@ import * as Server from "./server.js";
 import { ablageLaden } from "./posten.js";
 import { storiesBereich } from "./stories.js";
 import { kommentareBereich } from "./kommentare.js";
-import { planNeu, planUmschalter, planNeuAnsicht } from "./plan-neu.js";
+import { aufnahmeBereich } from "./aufnahme.js";
+import { planNeu, planAn, planUmschalter, planNeuAnsicht } from "./plan-neu.js";
 
 const app = document.getElementById("app");
 
 const BEREICHE = [
   { id: "kalender", name: "Kalender", ikon: "kalender", kicker: "Contentplan" },
+  { id: "aufnahme", name: "Aufnahme", ikon: "mikro", kicker: "Aufnahme" },
   { id: "stories", name: "Stories", ikon: "story", kicker: "Stories" },
   { id: "kommentare", name: "Engagement", ikon: "sprechblase", kicker: "Engagement" },
   { id: "formate", name: "Formate", ikon: "stapel", kicker: "Bibliothek" },
@@ -52,7 +54,7 @@ function kopf() {
     ),
     Z.bereich !== "mehr" && filterLeiste(),
     planUmschalter(),
-    Z.bereich === "kalender" && !planNeu() && kalenderKopf(),
+    Z.bereich === "kalender" && kalenderKopf(),
   );
 }
 
@@ -103,8 +105,9 @@ function zeichnen() {
 
   const inhalt = el("main", { class: "inhalt bereich-" + Z.bereich });
   const plan = planNeu();   // Neuer Plan (Entwurf) statt Kalender oder Formate, nur wenn umgeschaltet
-  const ansicht = plan ? planNeuAnsicht(plan)
+  const ansicht = plan ? el("div", {}, plan.map(planNeuAnsicht))
                 : Z.bereich === "kalender" ? kalender()
+                : Z.bereich === "aufnahme" ? aufnahmeBereich()
                 : Z.bereich === "stories" ? storiesBereich()
                 : Z.bereich === "kommentare" ? kommentareBereich()
                 : Z.bereich === "formate" ? formateBereich()
@@ -115,7 +118,7 @@ function zeichnen() {
   if (gleicherBereich && Z.bereich !== "kalender") inhalt.scrollTop = scroll;
 
   document.querySelector(".fab")?.remove();
-  if (Z.bereich === "kalender" && !plan) {
+  if (Z.bereich === "kalender" && !planAn()) {
     document.body.append(el("button", { class: "fab", "aria-label": "Neuer Eintrag",
       onclick: () => eintragDialog({ datum: Z.gewaehlt }) }, ikon("plus")));
   }
